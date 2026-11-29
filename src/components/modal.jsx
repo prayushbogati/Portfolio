@@ -1,6 +1,5 @@
 import { createPortal } from "react-dom"
 import { useEffect, useRef } from "react"
-import { Link } from "react-router-dom";
 import gsap from 'gsap'
 import { FaGithub } from "react-icons/fa";
 
