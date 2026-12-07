@@ -18,7 +18,7 @@ export default function Modal({ title, img, desc, onClose, tech, link }) {
         gsap.to(modalRef.current,
             {
                 opacity: 0,
-                scale: 0,
+                scale: 0.9,
                 duration: 0.25,
                 ease: 'power2.in',
                 onComplete: onClose

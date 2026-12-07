@@ -1,7 +1,7 @@
 import Modal from "./modal"
 import { useState } from "react"
 
-export default function ProjectCard({ img, name, desc, tech, link }) {
+export default function ProjectCard({ img, img2, name, desc, tech, link }) {
     const [showModal, setShowModal] = useState(false)
 
     return (
@@ -10,7 +10,7 @@ export default function ProjectCard({ img, name, desc, tech, link }) {
             {showModal && (
                 <Modal
                     title={name}
-                    img={img}
+                    img={img2}
                     desc={desc}
                     onClose={() => setShowModal(false)}
                     tech={tech}
